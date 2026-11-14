@@ -8,7 +8,6 @@ export async function googleAuthService() {
   })
 
   if (error) {
-    console.log(error)
     toast.error('Ой ошибка!', {
       description: error.message,
     })
