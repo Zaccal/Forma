@@ -15,7 +15,7 @@
     "@Forma/auth": "workspace:*",
     "@Forma/db": "workspace:*",
     "better-auth": "catalog:",
-    "hono": "^4.13.7",
+    "hono": "^4.13.19",
     "varlock": "catalog:",
     "zod": "catalog:"
   },

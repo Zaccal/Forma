@@ -15,7 +15,7 @@ import {
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { navigationItems, navigationItemsFooter } from './constants'
+import { navigationItems, navigationItemsFooter } from '../constants'
 
 export default function AppSidebar() {
   const pathname = usePathname()
