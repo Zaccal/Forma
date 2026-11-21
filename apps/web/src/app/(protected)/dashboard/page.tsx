@@ -3,7 +3,7 @@
 import { authClient } from '@/lib/auth-client'
 import { Button } from '@Forma/ui/components/button'
 
-export default async function DashboardPage() {
+export default function DashboardPage() {
   function logoutHandler() {
     authClient.signOut()
   }

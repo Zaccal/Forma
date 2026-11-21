@@ -68,7 +68,7 @@ export default function AppSidebar() {
         <nav aria-label="Настройки">
           <SidebarMenu>
             {navigationItemsFooter.map(items => (
-              <SidebarMenuItem>
+              <SidebarMenuItem key={items.href}>
                 <SidebarMenuButton
                   className="h-10 text-sm"
                   isActive={isActive(items.href)}
