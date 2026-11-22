@@ -12,7 +12,7 @@ export default function Layout({ children }: LayoutProps) {
       <AppSidebar />
       <main className="w-full">
         <Header />
-        <div className="wrapper">{children}</div>
+        {children}
       </main>
     </SidebarProvider>
   )

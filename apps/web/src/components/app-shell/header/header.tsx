@@ -13,7 +13,7 @@ export default function Header() {
   )?.title
 
   return (
-    <header className="border-b border-muted-foreground w-full px-4 sm:px-6 lg:px-8">
+    <header className="w-full px-4 sm:px-6 lg:px-8">
       <div className="py-4 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <SidebarTrigger />

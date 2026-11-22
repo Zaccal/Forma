@@ -1,19 +1,34 @@
-'use client'
-
-import { authClient } from '@/lib/auth-client'
-import { Button } from '@Forma/ui/components/button'
+import StatCard from '@/features/dashboard/stat-card'
 
 export default function DashboardPage() {
-  function logoutHandler() {
-    authClient.signOut()
-  }
-
   return (
     <div>
-      <p>Welcome </p>
-      <Button variant={'destructive'} onClick={logoutHandler}>
-        Log out
-      </Button>
+      <StatCard.Root>
+        <StatCard.Card
+          stat={{
+            title: 'New loeads',
+            stat: 42,
+          }}
+        />
+        <StatCard.Card
+          stat={{
+            title: 'New loeads',
+            stat: 42,
+          }}
+        />
+        <StatCard.Card
+          stat={{
+            title: 'New loeads',
+            stat: 42,
+          }}
+        />
+        <StatCard.Card
+          stat={{
+            title: 'New loeads',
+            stat: 42,
+          }}
+        />
+      </StatCard.Root>
     </div>
   )
 }
