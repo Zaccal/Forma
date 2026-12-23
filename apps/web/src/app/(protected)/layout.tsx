@@ -10,7 +10,7 @@ export default function Layout({ children }: LayoutProps) {
   return (
     <SidebarProvider>
       <AppSidebar />
-      <main className="w-full">
+      <main className="min-w-0 flex-1">
         <Header />
         {children}
       </main>

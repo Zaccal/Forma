@@ -1,34 +1,6 @@
-import StatCard from '@/features/dashboard/stat-card'
+import Dashboard from '@/features/dashboard'
+import { demoDashboardData } from '@/features/dashboard/data/demo-data'
 
 export default function DashboardPage() {
-  return (
-    <div>
-      <StatCard.Root>
-        <StatCard.Card
-          stat={{
-            title: 'New loeads',
-            stat: 42,
-          }}
-        />
-        <StatCard.Card
-          stat={{
-            title: 'New loeads',
-            stat: 42,
-          }}
-        />
-        <StatCard.Card
-          stat={{
-            title: 'New loeads',
-            stat: 42,
-          }}
-        />
-        <StatCard.Card
-          stat={{
-            title: 'New loeads',
-            stat: 42,
-          }}
-        />
-      </StatCard.Root>
-    </div>
-  )
+  return <Dashboard data={demoDashboardData} />
 }
