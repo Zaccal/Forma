@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react'
-import type { useDashboardState } from '../hooks/use-dashboard-state'
+import type { useDashboardState } from '../../hooks/use-dashboard-state'
 
 type DashboardContextValue = ReturnType<typeof useDashboardState>
 

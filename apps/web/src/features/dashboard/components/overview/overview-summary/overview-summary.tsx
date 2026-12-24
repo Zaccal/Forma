@@ -97,7 +97,12 @@ export default function OverviewSummary() {
           <OverviewSummaryEmpty />
         ) : (
           groups.map(({ item, required, shortage }) => (
-            <OverviewSummaryItem item={item} required={required} shortage={shortage} />
+            <OverviewSummaryItem
+              key={item.id}
+              item={item}
+              required={required}
+              shortage={shortage}
+            />
           ))
         )}
       </CardContent>

@@ -33,8 +33,8 @@ export default function AppSidebar() {
     <Sidebar>
       <SidebarHeader>
         <div className="flex items-center gap-3">
-          <Image src={'/logos/favicon.svg'} alt="Forma-Logo" width={48} height={48} />
-          <span className="font-bold text-2xl">Forma</span>
+          <Image src={'/favicon/favicon.svg'} alt="Forma-Logo" width={48} height={48} />
+          <span className="font-bold text-2xl">Forma.kz</span>
         </div>
       </SidebarHeader>
 

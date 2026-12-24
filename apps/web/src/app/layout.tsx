@@ -19,16 +19,18 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   title: 'Forma App',
   description: 'Full-stack web application',
+  manifest: '/favicon/site.webmanifest',
   icons: {
     icon: [
-      { url: '/logos/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
-      { url: '/logos/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
-      { url: '/logos/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
+      { url: '/favicon/favicon.svg', type: 'image/svg+xml' },
     ],
-    apple: [{ url: '/logos/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
-    shortcut: ['/logos/favicon.ico'],
+    shortcut: '/favicon/favicon.ico',
+    apple: [{ url: '/favicon/apple-touch-icon.png', sizes: '180x180' }],
   },
-  manifest: '/logos/site.webmanifest',
+  appleWebApp: {
+    title: 'Forma',
+  },
 }
 
 export default function RootLayout({
