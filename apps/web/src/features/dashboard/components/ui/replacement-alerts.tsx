@@ -27,7 +27,7 @@ import { IconChevronLeft, IconChevronRight, IconShieldCheck } from '@tabler/icon
 import { Button } from '@Forma/ui/components/button'
 import { cn } from '@Forma/ui/lib/utils'
 import type { IssuanceRow } from '../../types'
-import { formatDate } from '../../lib/dashboard'
+import { formatDate } from '../../utils/format-date'
 import StatusBadge from './status-badge'
 import IssuanceMobileList from './issuance-mobile-list'
 

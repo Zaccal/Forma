@@ -2,7 +2,7 @@ import type {
   EmployeeDetailsInput,
   EmployeeDetailsValues,
 } from '@/features/employees/schemas/employee-details.schema'
-import { sizeLabels } from '@/features/employees/lib/employees'
+import { sizeLabels } from '@/features/employees/lib/constants'
 import type { Sizes } from '@/features/employees/types'
 import { Field, FieldLabel } from '@Forma/ui/components/field'
 import { Input } from '@Forma/ui/components/input'

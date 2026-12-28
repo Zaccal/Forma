@@ -9,7 +9,8 @@ import CoverageBadge from './components/coverage-badge'
 import General from './components/profile/details'
 import { Issued, History, Norms } from './components/profile/equipment'
 import { useEmployees } from './hooks/use-employees'
-import { dateLabel, snapshot } from './lib/employees'
+import { snapshot } from './lib/constants'
+import { dateLabel } from './utils/date-label'
 
 const tabs = [
   { title: 'Общая информация', Content: General },

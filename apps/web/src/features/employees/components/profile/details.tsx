@@ -1,4 +1,4 @@
-import { sizeLabels } from '../../lib/employees'
+import { sizeLabels } from '../../lib/constants'
 import type { Employee, Sizes } from '../../types'
 
 function Details({ title, entries }: { title: string; entries: string[][] }) {

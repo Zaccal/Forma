@@ -1,6 +1,6 @@
 import { createContext, useContext, useState } from 'react'
 import type { Action, Employee } from '../types'
-import { emptyFilters, snapshot } from '../lib/employees'
+import { emptyFilters, snapshot } from '../lib/constants'
 import { toast } from 'sonner'
 
 export function useEmployeesState(data: Employee[]) {

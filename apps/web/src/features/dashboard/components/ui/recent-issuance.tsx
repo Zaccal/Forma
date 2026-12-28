@@ -16,7 +16,7 @@ import {
   CardContent,
 } from '@Forma/ui/components/card'
 import { IconPackageExport } from '@tabler/icons-react'
-import { formatDate } from '../../lib/dashboard'
+import { formatDate } from '../../utils/format-date'
 import type { IssuanceRow } from '../../types'
 import IssuanceMobileList from './issuance-mobile-list'
 

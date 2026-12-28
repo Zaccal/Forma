@@ -1,4 +1,4 @@
-import { getIssuanceRows } from '../../../lib/dashboard'
+import { getIssuanceRows } from '../../../utils/get-issuance-rows'
 import { useDashboard } from '../overview-context'
 import { Badge } from '@Forma/ui/components/badge'
 import {

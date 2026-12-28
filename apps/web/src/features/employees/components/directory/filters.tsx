@@ -9,7 +9,7 @@ import {
 } from '@Forma/ui/components/select'
 import { IconSearch, IconFilterOff } from '@tabler/icons-react'
 import { useEmployees } from '../../hooks/use-employees'
-import { emptyFilters, labels } from '../../lib/employees'
+import { emptyFilters, labels } from '../../lib/constants'
 import { sites } from '../../data/demo-data'
 
 export default function Filters() {

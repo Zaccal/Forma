@@ -1,7 +1,7 @@
 import { IconCalendar } from '@tabler/icons-react'
 import { useDashboard } from './overview-context'
 import { Label } from '@Forma/ui/components/label'
-import { formatDate } from '../../lib/dashboard'
+import { formatDate } from '../../utils/format-date'
 import {
   Select,
   SelectContent,

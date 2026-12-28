@@ -16,7 +16,8 @@ import {
   SelectContent,
   SelectItem,
 } from '@Forma/ui/components/select'
-import { addDays, formatDate } from '@/features/dashboard/lib/dashboard'
+import { addDays } from '@/features/dashboard/utils/add-days'
+import { formatDate } from '@/features/dashboard/utils/format-date'
 import OverviewSummaryItem from './overview-summary-item'
 import OverviewSummaryEmpty from './overview-summary-empty'
 

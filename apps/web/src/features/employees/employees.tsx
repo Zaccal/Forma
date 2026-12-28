@@ -4,7 +4,8 @@ import { Button } from '@Forma/ui/components/button'
 import { IconUserPlus, IconArchive, IconUsers } from '@tabler/icons-react'
 import Directory from './components/directory'
 import { useEmployees } from './hooks/use-employees'
-import { emptyFilters, dateLabel, snapshot } from './lib/employees'
+import { emptyFilters, snapshot } from './lib/constants'
+import { dateLabel } from './utils/date-label'
 
 export default function Employees() {
   const { open, archive, setArchive, setFilters, employees } = useEmployees()

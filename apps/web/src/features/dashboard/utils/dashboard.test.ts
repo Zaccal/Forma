@@ -2,14 +2,12 @@ import { describe, test } from 'node:test'
 import assert from 'node:assert/strict'
 import { demoDashboardData } from '../data/demo-data'
 import type { DashboardData } from '../types'
-import {
-  addDays,
-  addMonths,
-  createDemandCsv,
-  getDashboardSummary,
-  getDemand,
-  getIssuanceRows,
-} from './dashboard'
+import { addDays } from './add-days'
+import { addMonths } from './add-months'
+import { createDemandCsv } from './create-demand-csv'
+import { getDashboardSummary } from './get-dashboard-summary'
+import { getDemand } from './get-demand'
+import { getIssuanceRows } from './get-issuance-rows'
 
 function fixture(): DashboardData {
   return {

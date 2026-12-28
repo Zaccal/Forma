@@ -9,7 +9,9 @@ import {
   TableCell,
 } from '@Forma/ui/components/table'
 import { useEmployees } from '../../hooks/use-employees'
-import { matches, shortName, emptyFilters } from '../../lib/employees'
+import { emptyFilters } from '../../lib/constants'
+import { matches } from '../../utils/matches'
+import { shortName } from '../../utils/short-name'
 import CoverageBadge from '../coverage-badge'
 import EmployeeActions from '../employee-actions'
 

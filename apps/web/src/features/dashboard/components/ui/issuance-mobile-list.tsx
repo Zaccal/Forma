@@ -1,5 +1,5 @@
 import { cn } from '@Forma/ui/lib/utils'
-import { formatDate } from '../../lib/dashboard'
+import { formatDate } from '../../utils/format-date'
 import type { IssuanceRow } from '../../types'
 import StatusBadge from './status-badge'
 

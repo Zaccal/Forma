@@ -7,7 +7,9 @@ import {
   TableCell,
 } from '@Forma/ui/components/table'
 import StatusBadge from '../../../dashboard/components/ui/status-badge'
-import { issueDetails, dateLabel, norms } from '../../lib/employees'
+import { norms } from '../../lib/constants'
+import { dateLabel } from '../../utils/date-label'
+import { issueDetails } from '../../utils/issue-details'
 import type { Employee } from '../../types'
 
 function Records({ columns, children }: { columns: string[]; children: React.ReactNode }) {

@@ -1,4 +1,4 @@
-import { formatDate } from '../../lib/dashboard'
+import { formatDate } from '../../utils/format-date'
 import { useDashboard } from './overview-context'
 import RecentIssuance from '../ui/recent-issuance'
 import ReplacementAlerts from '../ui/replacement-alerts'

@@ -1,7 +1,10 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { demoEmployees } from '../data/demo-data'
-import { coverage, issueDetails, matches, shortName } from './employees'
+import { coverage } from './coverage'
+import { issueDetails } from './issue-details'
+import { matches } from './matches'
+import { shortName } from './short-name'
 
 test('sample records show all coverage states', () => {
   assert.deepEqual(demoEmployees.slice(0, 4).map(coverage), ['overdue', 'soon', 'valid', 'missing'])

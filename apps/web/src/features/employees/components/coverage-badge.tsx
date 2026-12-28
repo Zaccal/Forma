@@ -1,7 +1,8 @@
 import { Badge } from '@Forma/ui/components/badge'
 import { IconShieldOff } from '@tabler/icons-react'
 import StatusBadge from '../../dashboard/components/ui/status-badge'
-import { coverage, labels } from '../lib/employees'
+import { labels } from '../lib/constants'
+import { coverage } from '../utils/coverage'
 import type { Employee } from '../types'
 
 export default function CoverageBadge({ employee }: { employee: Employee }) {

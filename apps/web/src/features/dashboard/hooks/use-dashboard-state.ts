@@ -1,6 +1,9 @@
 import { useMemo, useState } from 'react'
 import { toast } from 'sonner'
-import { createDemandCsv, getDashboardSummary, getDemand, getIssuanceRows } from '../lib/dashboard'
+import { createDemandCsv } from '../utils/create-demand-csv'
+import { getDashboardSummary } from '../utils/get-dashboard-summary'
+import { getDemand } from '../utils/get-demand'
+import { getIssuanceRows } from '../utils/get-issuance-rows'
 import type { DashboardData } from '../types'
 
 export function useDashboardState(data: DashboardData) {
