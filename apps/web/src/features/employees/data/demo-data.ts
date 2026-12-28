@@ -4,7 +4,7 @@ import { demoDashboardData } from '../../dashboard/data/demo-data'
 export const sites = demoDashboardData.departments.map(site => site.name)
 
 function employee(
-  number: string,
+  employeeId: string,
   name: string,
   role: string,
   site: number,
@@ -26,8 +26,8 @@ function employee(
       issued: status === 'valid' ? '2026-04-18' : '2026-01-15',
     })
   return {
-    id: number,
-    number,
+    id: employeeId,
+    employeeId,
     name,
     role,
     site: sites[site - 1]!,

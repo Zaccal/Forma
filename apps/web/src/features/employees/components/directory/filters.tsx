@@ -1,7 +1,13 @@
 import { Input } from '@Forma/ui/components/input'
 import { Button } from '@Forma/ui/components/button'
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@Forma/ui/components/select'
 import { IconSearch, IconFilterOff } from '@tabler/icons-react'
-import DashboardSelect from '../../../dashboard/components/ui/dashboard-select'
 import { useEmployees } from '../../hooks/use-employees'
 import { emptyFilters, labels } from '../../lib/employees'
 import { sites } from '../../data/demo-data'
@@ -9,6 +15,33 @@ import { sites } from '../../data/demo-data'
 export default function Filters() {
   const { employees, filters, setFilters } = useEmployees()
   const roles = [...new Set(employees.map(e => e.role))].sort((a, b) => a.localeCompare(b, 'ru'))
+  const dropdowns = [
+    {
+      name: 'site',
+      label: 'Участок',
+      items: [
+        { value: '', label: 'Все участки' },
+        ...sites.map(site => ({ value: site, label: site })),
+      ],
+    },
+    {
+      name: 'role',
+      label: 'Должность',
+      items: [
+        { value: '', label: 'Все должности' },
+        ...roles.map(role => ({ value: role, label: role })),
+      ],
+    },
+    {
+      name: 'status',
+      label: 'Статус СИЗ',
+      items: [
+        { value: '', label: 'Все статусы СИЗ' },
+        ...Object.entries(labels).map(([value, label]) => ({ value, label })),
+      ],
+    },
+  ] as const
+
   return (
     <div className="grid gap-2 p-4 sm:grid-cols-2 xl:grid-cols-[minmax(15rem,1fr)_10rem_12rem_14rem_auto]">
       <div className="relative">
@@ -22,38 +55,28 @@ export default function Filters() {
           onChange={e => setFilters({ ...filters, search: e.target.value })}
         />
       </div>
-      <DashboardSelect
-        aria-label="Участок"
-        value={filters.site}
-        onChange={e => setFilters({ ...filters, site: e.target.value })}
-      >
-        <option value="">Все участки</option>
-        {sites.map(site => (
-          <option key={site}>{site}</option>
-        ))}
-      </DashboardSelect>
-      <DashboardSelect
-        aria-label="Должность"
-        value={filters.role}
-        onChange={e => setFilters({ ...filters, role: e.target.value })}
-      >
-        <option value="">Все должности</option>
-        {roles.map(role => (
-          <option key={role}>{role}</option>
-        ))}
-      </DashboardSelect>
-      <DashboardSelect
-        aria-label="Статус СИЗ"
-        value={filters.status}
-        onChange={e => setFilters({ ...filters, status: e.target.value })}
-      >
-        <option value="">Все статусы СИЗ</option>
-        {Object.entries(labels).map(([key, label]) => (
-          <option key={key} value={key}>
-            {label}
-          </option>
-        ))}
-      </DashboardSelect>
+      {dropdowns.map(({ name, label, items }) => (
+        <Select
+          key={name}
+          items={items}
+          value={filters[name]}
+          onValueChange={value => setFilters(prev => ({ ...prev, [name]: value ?? '' }))}
+        >
+          <SelectTrigger
+            aria-label={label}
+            className="w-full min-w-0 bg-card text-sm data-[size=default]:h-10"
+          >
+            <SelectValue className="min-w-0 truncate" />
+          </SelectTrigger>
+          <SelectContent>
+            {items.map(item => (
+              <SelectItem key={item.value} value={item.value} className="text-sm">
+                {item.label}
+              </SelectItem>
+            ))}
+          </SelectContent>
+        </Select>
+      ))}
       <Button
         variant="outline"
         size="xl"

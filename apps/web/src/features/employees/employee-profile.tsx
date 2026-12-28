@@ -4,8 +4,8 @@ import { IconArrowLeft, IconPencil } from '@tabler/icons-react'
 import { Button } from '@Forma/ui/components/button'
 import { Badge } from '@Forma/ui/components/badge'
 import { Tabs, TabsList, TabsTrigger, TabsContent } from '@Forma/ui/components/tabs'
-import EmployeeActions from './components/ui/employee-actions'
-import CoverageBadge from './components/ui/coverage-badge'
+import EmployeeActions from './components/employee-actions'
+import CoverageBadge from './components/coverage-badge'
 import General from './components/profile/details'
 import { Issued, History, Norms } from './components/profile/equipment'
 import { useEmployees } from './hooks/use-employees'
@@ -48,7 +48,7 @@ export default function EmployeeProfile({ id }: { id: string }) {
           </div>
           <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{employee.name}</h1>
           <p className="text-sm text-muted-foreground">
-            Таб. № {employee.number} · {employee.role} · {employee.site}
+            Таб. № {employee.employeeId} · {employee.role} · {employee.site}
           </p>
         </div>
         <div className="flex gap-2">

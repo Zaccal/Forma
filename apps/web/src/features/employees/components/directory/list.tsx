@@ -10,8 +10,8 @@ import {
 } from '@Forma/ui/components/table'
 import { useEmployees } from '../../hooks/use-employees'
 import { matches, shortName, emptyFilters } from '../../lib/employees'
-import CoverageBadge from '../ui/coverage-badge'
-import EmployeeActions from '../ui/employee-actions'
+import CoverageBadge from '../coverage-badge'
+import EmployeeActions from '../employee-actions'
 
 export default function List() {
   const { employees, archive, filters, setFilters } = useEmployees()
@@ -65,7 +65,7 @@ export default function List() {
                   {shortName(e.name)}
                 </Link>
               </TableCell>
-              <TableCell className="tabular-nums text-muted-foreground">{e.number}</TableCell>
+              <TableCell className="tabular-nums text-muted-foreground">{e.employeeId}</TableCell>
               <TableCell>{e.role}</TableCell>
               <TableCell>{e.site}</TableCell>
               <TableCell>
@@ -84,7 +84,7 @@ export default function List() {
             <Link className="min-w-0 space-y-2 wrap-anywhere" href={`/dashboard/employees/${e.id}`}>
               <p className="font-medium">{e.name}</p>
               <p className="text-muted-foreground">
-                № {e.number} · {e.role} · {e.site}
+                № {e.employeeId} · {e.role} · {e.site}
               </p>
               <CoverageBadge employee={e} />
             </Link>

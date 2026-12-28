@@ -15,8 +15,8 @@ import {
   IconArchive,
   IconRestore,
 } from '@tabler/icons-react'
-import { useEmployees } from '../../hooks/use-employees'
-import type { Employee } from '../../types'
+import { useEmployees } from '../hooks/use-employees'
+import type { Employee } from '../types'
 
 export default function EmployeeActions({
   employee,

@@ -24,7 +24,7 @@ export default function General({ employee: e }: { employee: Employee }) {
         title="Личные данные"
         entries={[
           ['ФИО', e.name],
-          ['Табельный номер', e.number],
+          ['Табельный номер', e.employeeId],
           ['Должность', e.role],
           ['Участок', e.site],
           ['Статус', e.archived ? 'В архиве' : 'Работает'],
