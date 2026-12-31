@@ -83,7 +83,7 @@ export default function List() {
       <ul className="lg:hidden">
         {rows.map(e => (
           <li key={e.id} className="flex justify-between gap-2 border-t p-4 text-sm">
-            <Link className="min-w-0 space-y-2 wrap-anywhere" href={`/dashboard/employees/${e.id}`}>
+            <Link className="min-w-0 space-y-2 wrap-anywhere" href={`/employees/${e.id}`}>
               <p className="font-medium">{e.name}</p>
               <p className="text-muted-foreground">
                 № {e.employeeId} · {e.role} · {e.site}

@@ -23,7 +23,7 @@ export default function EmployeeProfile({ id }: { id: string }) {
   const employee = employees.find(e => e.id === id)
   const back = (
     <Link
-      href="/dashboard/employees"
+      href="/employees"
       className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
     >
       <IconArrowLeft size={16} />
