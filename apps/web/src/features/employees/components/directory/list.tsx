@@ -52,7 +52,7 @@ export default function List() {
                 <Link
                   className="flex items-center gap-3 font-medium hover:underline"
                   title={e.name}
-                  href={`/dashboard/employees/${e.id}`}
+                  href={`/employees/${e.id}`}
                 >
                   <span
                     aria-hidden

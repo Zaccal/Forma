@@ -44,7 +44,7 @@ export default function EmployeeActions({
         className="w-60 [&_[role=menuitem]]:min-h-10 [&_[role=menuitem]]:text-sm"
       >
         {!profile && (
-          <DropdownMenuItem render={<Link href={`/dashboard/employees/${employee.id}`} />}>
+          <DropdownMenuItem render={<Link href={`/employees/${employee.id}`} />}>
             <IconId />
             Открыть карточку
           </DropdownMenuItem>

@@ -12,15 +12,15 @@ import {
 
 export const navigationItems = [
   { title: 'Обзор', href: '/dashboard', icon: IconLayoutDashboard },
-  { title: 'Сотрудники', href: '/dashboard/employees', icon: IconUsers },
-  { title: 'Каталог СИЗ', href: '/dashboard/ppe-catalog', icon: IconHelmet },
-  { title: 'Выдача и возврат', href: '/dashboard/issuance', icon: IconArrowsExchange },
-  { title: 'Склад', href: '/dashboard/warehouse', icon: IconBuildingWarehouse },
-  { title: 'Подразделение', href: '/dashboard/departments', icon: IconSitemap },
-  { title: 'Отчеты', href: '/dashboard/reports', icon: IconChartBar },
+  { title: 'Сотрудники', href: '/employees', icon: IconUsers },
+  { title: 'Каталог СИЗ', href: '/ppe-catalog', icon: IconHelmet },
+  { title: 'Выдача и возврат', href: '/issuance', icon: IconArrowsExchange },
+  { title: 'Склад', href: '/warehouse', icon: IconBuildingWarehouse },
+  { title: 'Подразделение', href: '/departments', icon: IconSitemap },
+  { title: 'Отчеты', href: '/reports', icon: IconChartBar },
 ]
 
 export const navigationItemsFooter = [
-  { title: 'Настройки', href: '/dashboard/settings', icon: IconSettings },
-  { title: 'Помощь & Поддержка', href: '/dashboard/help-and-support', icon: IconHeadset },
+  { title: 'Настройки', href: '/settings', icon: IconSettings },
+  { title: 'Помощь & Поддержка', href: '/help-and-support', icon: IconHeadset },
 ]
