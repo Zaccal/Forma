@@ -32,7 +32,7 @@ import {
   IconRuler,
   IconSearch,
 } from '@tabler/icons-react'
-import StatCard from '../../dashboard/components/ui/stat-card'
+import StatCard from '@/components/stat-card'
 import { usePpeCatalog } from '../hooks/use-ppe-catalog'
 import { categories, defaultFilters, seasons } from '../lib/constants'
 import { matches } from '../utils/matches'

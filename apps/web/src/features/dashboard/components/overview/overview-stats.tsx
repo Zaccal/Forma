@@ -1,5 +1,5 @@
 import { IconAlertTriangle, IconClock, IconPackageExport, IconUsers } from '@tabler/icons-react'
-import StatCard from '../ui/stat-card'
+import StatCard from '@/components/stat-card'
 import { useDashboard } from './overview-context'
 
 export function OverviewStats() {
