@@ -23,4 +23,6 @@ export const norms = {
   helmet: { name: 'Каска', quantity: '1 шт.', months: 24 },
 }
 
-export const emptyFilters = { search: '', site: '', role: '', status: '' }
+export function employeeFilters(archived: boolean) {
+  return [{ id: 'archived', value: archived }]
+}

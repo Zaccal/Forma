@@ -1,5 +1,4 @@
 import Stats from './stats'
-import Filters from './filters'
-import List from './list'
+import Table from './table'
 
-export default { Stats, Filters, List }
+export default { Stats, Table }

@@ -2,7 +2,7 @@
 
 import { PpeCatalogContext, usePpeCatalogState } from './hooks/use-ppe-catalog'
 import { PpeArchiveDialog } from './components/ppe-actions'
-import PpeSheet from './components/ppe-sheet'
+import PpeSheet from './components/ppe-sheet/ppe-sheet'
 import type { CatalogData } from './types'
 
 export default function PpeCatalogRoot({

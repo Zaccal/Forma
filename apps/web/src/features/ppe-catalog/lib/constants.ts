@@ -11,9 +11,4 @@ export const categories = [
 export const units = ['Комплект', 'Пара', 'Штука'] as const
 export const seasons = ['Всесезонная', 'Летняя', 'Зимняя', 'Демисезонная'] as const
 
-export const defaultFilters = {
-  search: '',
-  category: '',
-  season: '',
-  status: 'active',
-}
+export const defaultFilters = [{ id: 'status', value: 'active' }]

@@ -3,7 +3,7 @@
 import { Badge } from '@Forma/ui/components/badge'
 import { Button } from '@Forma/ui/components/button'
 import { IconPlus } from '@tabler/icons-react'
-import Directory from './components/directory'
+import Directory from './components/directory/index'
 import { usePpeCatalog } from './hooks/use-ppe-catalog'
 
 export default function PpeCatalog() {
@@ -33,8 +33,7 @@ export default function PpeCatalog() {
         <h2 id="catalog-heading" className="px-4 pt-4 text-lg font-semibold">
           Позиции справочника
         </h2>
-        <Directory.Filters />
-        <Directory.List />
+        <Directory.Table />
       </section>
     </>
   )

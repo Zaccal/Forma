@@ -1,8 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { demoCatalog } from '../data/demo-data'
-import { defaultFilters } from '../lib/constants'
-import { matches } from '../utils/matches'
 import { createPpeDetailsSchema, ppeDetailsDefaults, ppeSizesSchema } from './ppe-item.schema'
 
 const item = demoCatalog.items[0]!
@@ -77,28 +75,6 @@ test('duplicate normalized sizes cannot be saved', () => {
       false,
     )
   }
-})
-
-test('filters combine search, category, season and status', () => {
-  assert.equal(matches(item, { ...defaultFilters, search: '  КОСТЮМ ' }), true)
-  assert.equal(matches(item, { ...defaultFilters, search: item.article.toLowerCase() }), true)
-  assert.equal(
-    matches(item, { ...defaultFilters, category: item.category, season: item.season }),
-    true,
-  )
-  assert.equal(matches(item, { ...defaultFilters, category: 'Спецобувь' }), false)
-  assert.equal(matches(item, { ...defaultFilters, season: 'Зимняя' }), false)
-  assert.equal(matches({ ...item, archived: true }, defaultFilters), false)
-  assert.equal(
-    matches({ ...item, archived: true }, { ...defaultFilters, status: 'archived' }),
-    true,
-  )
-  assert.equal(matches(item, { ...defaultFilters, status: '' }), true)
-  assert.equal(matches({ ...item, archived: true }, { ...defaultFilters, status: '' }), true)
-  assert.equal(
-    matches({ ...item, name: 'Куртка утеплённая' }, { ...defaultFilters, search: 'утепленная' }),
-    true,
-  )
 })
 
 test('warehouse demo references catalog records and retains zero balances', () => {

@@ -4,11 +4,12 @@ import { Button } from '@Forma/ui/components/button'
 import { IconUserPlus, IconArchive, IconUsers } from '@tabler/icons-react'
 import Directory from './components/directory'
 import { useEmployees } from './hooks/use-employees'
-import { emptyFilters, snapshot } from './lib/constants'
+import { snapshot } from './lib/constants'
 import { dateLabel } from './utils/date-label'
+import { employeeFilters } from './utils/employee-filters'
 
 export default function Employees() {
-  const { open, archive, setArchive, setFilters, employees } = useEmployees()
+  const { open, archive, setColumnFilters, employees } = useEmployees()
   return (
     <>
       <div className="flex flex-wrap items-center justify-between gap-4">
@@ -31,10 +32,7 @@ export default function Employees() {
           <Button
             variant="ghost"
             className="text-sm text-muted-foreground"
-            onClick={() => {
-              setArchive(!archive)
-              setFilters(emptyFilters)
-            }}
+            onClick={() => setColumnFilters(employeeFilters(!archive))}
           >
             {archive ? (
               <>
@@ -48,8 +46,7 @@ export default function Employees() {
             )}
           </Button>
         </div>
-        <Directory.Filters />
-        <Directory.List />
+        <Directory.Table />
       </section>
     </>
   )

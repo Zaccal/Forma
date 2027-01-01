@@ -66,3 +66,13 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## shadcn/ui
+
+- Use the shadcn MCP server to discover and inspect components.
+- Prefer existing components from @Forma/ui.
+- Install missing shadcn components using:
+  bunx shadcn@latest add <component> --cwd apps/web
+- Preserve the existing base-lyra style and Tabler icons.
+- Follow the existing compound component architecture.
+- Do not overwrite customized UI components without approval.
