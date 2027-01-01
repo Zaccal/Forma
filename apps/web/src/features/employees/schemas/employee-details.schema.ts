@@ -1,5 +1,4 @@
 import { z } from 'zod/mini'
-import type { Employee } from '../types'
 import { siteSchema } from './employee-transfer.schema'
 
 const text = z.string().check(z.trim())
@@ -20,7 +19,7 @@ export const employeeDetailsDefaults = {
   sizes: sizes.parse({}),
 }
 
-const employeeDetailsSchema = z.object({
+export const employeeDetailsSchema = z.object({
   name: text.check(
     z.minLength(1, 'Введите ФИО.'),
     z.overwrite(name => name.replace(/\s+/g, ' ')),
@@ -33,12 +32,3 @@ const employeeDetailsSchema = z.object({
 
 export type EmployeeDetailsInput = z.input<typeof employeeDetailsSchema>
 export type EmployeeDetailsValues = z.infer<typeof employeeDetailsSchema>
-
-export function createEmployeeDetailsSchema(employees: Employee[], currentId?: string) {
-  return employeeDetailsSchema.check(
-    z.refine(
-      ({ employeeId }) => !employees.some(e => e.id !== currentId && e.employeeId === employeeId),
-      { path: ['employeeId'], error: 'Этот табельный номер уже используется.' },
-    ),
-  )
-}

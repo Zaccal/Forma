@@ -2,7 +2,7 @@ import { z } from 'zod/mini'
 import { categories, seasons, units } from '../lib/constants'
 
 const text = z.string().check(z.trim())
-const detailsSchema = z.object({
+export const ppeDetailsSchema = z.object({
   name: text.check(
     z.minLength(1, 'Введите наименование.'),
     z.maxLength(200, 'Не более 200 символов.'),
@@ -20,7 +20,7 @@ const detailsSchema = z.object({
   season: z.enum(seasons),
 })
 
-export type PpeDetailsValues = z.infer<typeof detailsSchema>
+export type PpeDetailsValues = z.infer<typeof ppeDetailsSchema>
 
 export const ppeDetailsDefaults: PpeDetailsValues = {
   name: '',
@@ -30,23 +30,6 @@ export const ppeDetailsDefaults: PpeDetailsValues = {
   unit: 'Комплект',
   wearMonths: 12,
   season: 'Всесезонная',
-}
-
-export function createPpeDetailsSchema(
-  items: { id: string; article: string }[],
-  currentId?: string,
-) {
-  return detailsSchema.check(
-    z.refine(
-      ({ article }) =>
-        !items.some(
-          item =>
-            item.id !== currentId &&
-            item.article.trim().toLocaleLowerCase('ru') === article.toLocaleLowerCase('ru'),
-        ),
-      { path: ['article'], error: 'Этот артикул уже используется, в том числе в архиве.' },
-    ),
-  )
 }
 
 export const ppeSizesSchema = z.object({
