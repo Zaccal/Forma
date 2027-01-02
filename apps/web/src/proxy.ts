@@ -2,7 +2,7 @@ import { authClient } from '@/lib/auth-client'
 import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 
-const PROTECTED_ROUTES = ['/dashboard'] as const
+const PROTECTED_ROUTES = ['/dashboard', '/employees', '/ppe-catalog'] as const
 const AUTH_ROUTE = '/'
 
 export async function proxy(request: NextRequest) {
